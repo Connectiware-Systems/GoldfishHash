@@ -1,5 +1,8 @@
 <p align="center"><img src="GoldfishHash.png" width="128" alt="GoldfishHash icon"></p>
 
+<p align="center"><img src="screenshot.png" width="700" alt="GoldfishHash comparing two builds"></p>
+<p align="center"><em>The current release matches the published hash (green); an older build doesn't (red).</em></p>
+
 # GoldfishHash
 
 A tiny Windows app for checking SHA-256 file hashes. Pin it to your taskbar, drop files on it, and see at a glance whether they match a published hash.
@@ -34,6 +37,8 @@ You only need Windows 10 or 11, because the C# compiler is built into Windows (.
 1. Download or clone this repository.
 2. Double-click `build.bat`.
 3. Run `GoldfishHash.exe`, then right-click its taskbar button and choose **Pin to taskbar**.
+
+A build from source works the same, but its hash won’t match the Release, because each build is stamped with the time it was built. (you will get your own hash!)
 
 ## License
 
